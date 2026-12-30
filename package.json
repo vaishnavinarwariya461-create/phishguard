@@ -1,0 +1,14 @@
+{
+  "name": "phishguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PhishGuard - Phishing URL Risk Analyzer with persistent scan history and secure authentication",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "db:migrate:local": "node backend/scripts/migrate-local.mjs"
+  }
+}
